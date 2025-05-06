@@ -77,19 +77,19 @@ Throwable(Throwable cause) — создаёт новый объект с ука�
 
 Конструкция появилась в Java 7, для автоматического закрытия без финального блока ресурс должен быть объявлен внутри try:
 
-`try (Scanner scanner = new Scanner(new File("test.txt"))) {
+`try (Scanner scanner = new Scanner(new File("test.txt"))) {`
 
-    while (scanner.hasNext()) {
+    `while (scanner.hasNext()) {`
 
-        System.out.println(scanner.nextLine());
+        `System.out.println(scanner.nextLine());`
 
-    }
+    `}`
 
-} catch (FileNotFoundException fnfe) {
+`} catch (FileNotFoundException fnfe) {`
 
-    fnfe.printStackTrace();
+    `fnfe.printStackTrace();`
 
-}`
+`}`
 
 Класс в ресурсах должен реализовать интерфейсы Closeable или AutoCloseable и переопределить метод close.
 
