@@ -5,8 +5,11 @@ Throwable — базовый класс всех исключений в язы�
 Некоторые конструкторы класса Throwable:
 
 Throwable() — создаёт новый объект с нулевым подробным сообщением.
+
 Throwable(String message) — создаёт новый объект с указанным подробным сообщением.
+
 Throwable(String message, Throwable cause) — создаёт новый объект с указанным подробным сообщением и причиной.
+
 Throwable(Throwable cause) — создаёт новый объект с указанной причиной.
 
 Некоторые методы класса Throwable:
@@ -18,13 +21,13 @@ void printStackTrace() — выводит трассировку стека в �
 
 **Checked исключения (Compile-Time)** возникают во время компиляции (компилятор проверяет, обработаны ли они). исключительные ситуации, предвидимые еще на стадии написания программы, и для которых должен быть написан код обработки.  Наследуются от Exception (но не от RuntimeException). Обязательны к обработке: если метод может выбросить checked-исключение, его нужно либо: обернуть в try-catch, пробросить через throws.
 
-Примеры: IOException, SQLException, ClassNotFoundException, FileNotFoundException.
+_Примеры: IOException, SQLException, ClassNotFoundException, FileNotFoundException._
 
 **Unchecked исключения (Runtime)** возникают во время выполнения (компилятор не проверяет их наличие). Наследуются от RuntimeException. Не обязательны к обработке (но можно ловить, если нужно). Обычно указывают на ошибки программиста (например, NullPointerException, деление на ноль).
 
-Примеры: NullPointerException, ArrayIndexOutOfBoundsException, ArithmeticException, IllegalArgumentException.
+_Примеры: NullPointerException, ArrayIndexOutOfBoundsException, ArithmeticException, IllegalArgumentException._
 
-**Error** - в результате сбоя работы JVM, переполнения памяти или сбоя системы. Наследуются от Error (например, OutOfMemoryError, StackOverflowError). Обычно они свидетельствуют о серьезных проблемах, устранить которые программными средствами невозможно. Не нужно ловить (обычно их невозможно корректно обработать).
+**Error** - в результате сбоя работы JVM, переполнения памяти или сбоя системы. Наследуются от Error (_например, OutOfMemoryError, StackOverflowError_). Обычно они свидетельствуют о серьезных проблемах, устранить которые программными средствами невозможно. Не нужно ловить (обычно их невозможно корректно обработать).
 
 
 ## 3. Ключевые слова исключений.
