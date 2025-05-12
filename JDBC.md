@@ -97,3 +97,13 @@ true - значение по умолчанию. Вызов методов commi
 `connection.setAutoCommit(true)`
 если мы хотим сохранить дефолтное поведение. Мы не закрываем наше соединение и не создаем его заново, а каждый раз переиспользуем.
 
+
+## 9. Что такое пул соединений?
+
+В java-приложениях всегда используется connection pool (5-20 соединений). Создается только 1 соединение в самом начале, и каждый раз возвращаем соединение вместо закрытия. Удобно создать:
+
+`BlockingQueue<Connection> pool = new ArrayBlockingQueue<>(size);`
+
+![image](https://github.com/user-attachments/assets/e33f2161-53e0-4272-84ed-471066f1f69f)
+
+![image](https://github.com/user-attachments/assets/f6ef35d9-da10-477c-b0b3-63c3f2b8e2f3)
