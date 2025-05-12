@@ -7,3 +7,5 @@ Welcome to the ITQuestions wiki!
 [3. JDBC](https://github.com/IrinaSerebryakova/ITQuestions/wiki/JDBC)
 
 [4. SQL](https://github.com/IrinaSerebryakova/ITQuestions/wiki/SQL)
+
+[5. Hibernate](https://github.com/IrinaSerebryakova/ITQuestions/wiki/Hibernate)
