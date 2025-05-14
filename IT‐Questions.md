@@ -9,3 +9,5 @@ Welcome to the ITQuestions wiki!
 [4. SQL](https://github.com/IrinaSerebryakova/ITQuestions/wiki/SQL)
 
 [5. Hibernate](https://github.com/IrinaSerebryakova/ITQuestions/wiki/Hibernate)
+
+[6. Garbage collector](https://github.com/IrinaSerebryakova/ITQuestions/wiki/Garbage-collector)
