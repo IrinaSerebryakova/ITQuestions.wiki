@@ -11,3 +11,5 @@ Welcome to the ITQuestions wiki!
 [5. Hibernate](https://github.com/IrinaSerebryakova/ITQuestions/wiki/Hibernate)
 
 [6. Garbage collector](https://github.com/IrinaSerebryakova/ITQuestions/wiki/Garbage-collector)
+
+[7. Spring Framework](https://github.com/IrinaSerebryakova/ITQuestions/wiki/Spring-Framework)
