@@ -24,5 +24,6 @@ Welcome to the ITQuestions wiki!
 
 [12. Многопоточность](https://github.com/IrinaSerebryakova/ITQuestions/wiki/%D0%9C%D0%BD%D0%BE%D0%B3%D0%BE%D0%BF%D0%BE%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C)
 
+[13. Kafka](https://github.com/IrinaSerebryakova/ITQuestions/wiki/Kafka)
 
 
