@@ -1,8 +1,8 @@
 Welcome to the ITQuestions wiki!
 
-[1. Принципы ООП](https://github.com/IrinaSerebryakova/ITQuestions/wiki/%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B-%D0%9E%D0%9E%D0%9F)
+[Принципы ООП](https://github.com/IrinaSerebryakova/ITQuestions/wiki/%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B-%D0%9E%D0%9E%D0%9F)
 
-[2. Принципы разработки](https://github.com/IrinaSerebryakova/ITQuestions/wiki/%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8)
+[Принципы разработки](https://github.com/IrinaSerebryakova/ITQuestions/wiki/%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%8B-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8)
 
 [3. Git](https://github.com/IrinaSerebryakova/ITQuestions/wiki/Git)
 
