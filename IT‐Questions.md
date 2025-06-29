@@ -16,6 +16,8 @@ Welcome to the ITQuestions wiki!
 
 [SQL](https://github.com/IrinaSerebryakova/ITQuestions/wiki/SQL)
 
+[JVM](https://github.com/IrinaSerebryakova/ITQuestions/wiki/JVM)
+
 [Hibernate](https://github.com/IrinaSerebryakova/ITQuestions/wiki/Hibernate)
 
 [Spring Framework](https://github.com/IrinaSerebryakova/ITQuestions/wiki/Spring-Framework)
